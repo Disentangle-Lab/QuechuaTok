@@ -2,9 +2,9 @@
 
 **Morphological Tokenization Benchmark for Southern Quechua**
 
-**Author:** Maria Contreras ([@macmaky](https://www.kaggle.com/macmaky))
+**Author:** Maria Contreras ([Disentangle Lab](https://github.com/Disentangle-Lab)) ([@macmaky](https://www.kaggle.com/macmaky))
 **Paper:** https://arxiv.org/abs/2606.23943
-**Code:** [GitHub](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) · [Kaggle](https://www.kaggle.com/code/macmaky/quechuatok)
+**Code:** [GitHub](https://github.com/Disentangle-Lab/QuechuaTok) · [Kaggle](https://www.kaggle.com/code/macmaky/quechuatok)
 
 QuechuaTok is a comparative benchmark of subword tokenizers for Southern
 Quechua, a low-resource, highly agglutinative language. It trains and
@@ -20,7 +20,7 @@ incorrect morpheme boundaries.
 The PRPE segmenter is installable without training anything:
 
 ```bash
-pip install "git+https://github.com/mcontrerasmalpar-pixel/QuechuaTok.git"
+pip install "git+https://github.com/Disentangle-Lab/QuechuaTok.git"
 ```
 
 From a clone:
@@ -52,7 +52,7 @@ python eval/test_morphacc_gold.py
 
 ## QuechuaBERT (scaffold)
 
-Issue [#8](https://github.com/mcontrerasmalpar-pixel/QuechuaTok/issues/8): small masked LM on Southern Quechua using the **same PRPE segmentation** as the installable package.
+Issue [#8](https://github.com/Disentangle-Lab/QuechuaTok/issues/8): small masked LM on Southern Quechua using the **same PRPE segmentation** as the installable package.
 
 Base install stays light (no torch). For MLM:
 
@@ -233,4 +233,4 @@ If you use this work, please cite:
 - Rios, A. (2016). *A Basic Language Technology Toolkit for Quechua.* — [SQUOIA repository](https://github.com/ariosquoia/squoia)
 - SQUOIA Quechua treebank (CoNLL/PML), 31-07-2015: https://github.com/a-rios/squoia/releases/tag/31-07-2015
 
-**Links:** [arXiv](https://arxiv.org/abs/2606.23943) | [GitHub](https://github.com/mcontrerasmalpar-pixel/QuechuaTok) | [Kaggle](https://www.kaggle.com/code/macmaky/quechuatok)
+**Links:** [arXiv](https://arxiv.org/abs/2606.23943) | [GitHub](https://github.com/Disentangle-Lab/QuechuaTok) | [Kaggle](https://www.kaggle.com/code/macmaky/quechuatok)

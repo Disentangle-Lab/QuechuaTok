@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Morphological PRPE tokenizer for Southern Quechua"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Maria Contreras", email = "mcontrerasmalpar@gmail.com" }]
+authors = [{ name = "Maria Contreras — Disentangle Lab", email = "mcontrerasmalpar@gmail.com" }]
 requires-python = ">=3.10"
 keywords = ["quechua", "tokenizer", "nlp", "morphology", "low-resource"]
 classifiers = [
@@ -30,7 +30,7 @@ mlm = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mcontrerasmalpar-pixel/QuechuaTok"
+Homepage = "https://github.com/Disentangle-Lab/QuechuaTok"
 Paper = "https://arxiv.org/abs/2606.23943"
 
 [tool.setuptools.packages.find]

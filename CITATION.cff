@@ -5,8 +5,9 @@ authors:
   - family-names: Contreras
     given-names: Maria
     alias: macmaky
-url: https://github.com/mcontrerasmalpar-pixel/QuechuaTok
-repository-code: https://github.com/mcontrerasmalpar-pixel/QuechuaTok
+    affiliation: Disentangle Lab
+url: https://github.com/Disentangle-Lab/QuechuaTok
+repository-code: https://github.com/Disentangle-Lab/QuechuaTok
 license: MIT
 date-released: "2026-06-30"
 preferred-citation:
