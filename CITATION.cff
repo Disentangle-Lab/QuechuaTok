@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: If you use this work, please cite the paper below.
 title: QuechuaTok
+version: "1.0.0"
+doi: 10.5281/zenodo.24619087
 authors:
   - family-names: Contreras
     given-names: Maria

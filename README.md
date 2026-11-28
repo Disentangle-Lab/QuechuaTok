@@ -1,5 +1,7 @@
 # QuechuaTok
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24619087.svg)](https://doi.org/10.5281/zenodo.24619087)
+
 **Morphological Tokenization Benchmark for Southern Quechua**
 
 **Author:** Maria Contreras ([Disentangle Lab](https://github.com/Disentangle-Lab)) ([@macmaky](https://www.kaggle.com/macmaky))
