@@ -192,7 +192,7 @@ Gold for `munakuwarqanki` is `muna | ku | wa | rqa | nki` (notebook examples; BP
   8. SQUOIA finite-state analyzer setup (Rios, 2016) and silver-standard morphological evaluation
   9. Bigram perplexity evaluation
 - [`eval/`](eval/) — MorphAcc gold (`morphacc_gold.json` = frozen 15; `morphacc_gold_500.json` = treebank 500), PRPE suffix lexicon, scorer, and builder
-- [`LICENSE`](LICENSE) — MIT
+- [`LICENSE`](LICENSE) — Apache-2.0
 - [`CITATION.cff`](CITATION.cff)
 - [`requirements.txt`](requirements.txt)
 
@@ -236,3 +236,12 @@ If you use this work, please cite:
 - SQUOIA Quechua treebank (CoNLL/PML), 31-07-2015: https://github.com/a-rios/squoia/releases/tag/31-07-2015
 
 **Links:** [arXiv](https://arxiv.org/abs/2606.23943) | [GitHub](https://github.com/Disentangle-Lab/QuechuaTok) | [Kaggle](https://www.kaggle.com/code/macmaky/quechuatok)
+
+## Released models and data (DOIs)
+
+| Artifact | DOI |
+|---|---|
+| [quechua-chanka-mt-prpe](https://huggingface.co/makitty/quechua-chanka-mt-prpe) (PRPE tokenizer + MT model) | [10.57967/hf/12215](https://doi.org/10.57967/hf/12215) |
+| [quechua-chanka-mt-bpe](https://huggingface.co/makitty/quechua-chanka-mt-bpe) (BPE baseline) | [10.57967/hf/12216](https://doi.org/10.57967/hf/12216) |
+| [quechua-chanka-unified-v2](https://huggingface.co/datasets/makitty/quechua-chanka-unified-v2) (dataset) | [10.57967/hf/12211](https://doi.org/10.57967/hf/12211) |
+| [cholon-nlp-legacy](https://huggingface.co/datasets/makitty/cholon-nlp-legacy) (MBA evaluation data) | [10.57967/hf/12214](https://doi.org/10.57967/hf/12214) |

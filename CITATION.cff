@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: If you use this work, please cite the paper below.
 title: QuechuaTok
-version: "1.0.0"
+version: "1.0.1"
 doi: 10.5281/zenodo.24619087
 authors:
   - family-names: Contreras
@@ -10,8 +10,8 @@ authors:
     affiliation: Disentangle Lab
 url: https://github.com/Disentangle-Lab/QuechuaTok
 repository-code: https://github.com/Disentangle-Lab/QuechuaTok
-license: MIT
-date-released: "2026-06-30"
+license: Apache-2.0
+date-released: "2026-12-06"
 preferred-citation:
   type: article
   authors:
@@ -24,3 +24,28 @@ preferred-citation:
     - type: other
       value: "arXiv:2606.23943"
       description: arXiv preprint
+references:
+  - type: software
+    title: "quechua-chanka-mt-prpe"
+    authors: [{family-names: Contreras, given-names: Maria}]
+    year: 2026
+    doi: "10.57967/hf/12215"
+    url: "https://huggingface.co/makitty/quechua-chanka-mt-prpe"
+  - type: software
+    title: "quechua-chanka-mt-bpe"
+    authors: [{family-names: Contreras, given-names: Maria}]
+    year: 2026
+    doi: "10.57967/hf/12216"
+    url: "https://huggingface.co/makitty/quechua-chanka-mt-bpe"
+  - type: dataset
+    title: "Quechua Chanka Unified v2"
+    authors: [{family-names: Contreras, given-names: Maria}]
+    year: 2026
+    doi: "10.57967/hf/12211"
+    url: "https://huggingface.co/datasets/makitty/quechua-chanka-unified-v2"
+  - type: dataset
+    title: "Cholón / Seeptsá NLP Legacy"
+    authors: [{family-names: Contreras, given-names: Maria}]
+    year: 2026
+    doi: "10.57967/hf/12214"
+    url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy"
