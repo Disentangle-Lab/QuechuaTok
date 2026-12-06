@@ -1,0 +1,49 @@
+{
+  "title": "QuechuaTok: Morphological Tokenization Benchmark for Southern Quechua",
+  "upload_type": "software",
+  "description": "<p>QuechuaTok is a comparative benchmark of subword tokenizers for Southern Quechua, a low-resource, highly agglutinative language. It trains and evaluates BPE, Unigram LM and WordPiece tokenizers alongside PRPE, a custom rule-based morphological segmenter, and shows that fertility rate alone is not enough to judge a tokenizer: a tokenizer can reach very low fertility by memorizing frequent strings while still producing linguistically incorrect morpheme boundaries. The repository includes the PRPE segmenter, evaluation code, and the MorphAcc (Morphological Boundary Accuracy) gold evaluation set.</p><p>Companion paper: arXiv:2606.23943. Released models and data: Hugging Face DOIs 10.57967/hf/12215, 10.57967/hf/12216 and 10.57967/hf/12211.</p><p><strong>License:</strong> Apache-2.0 (starting with v1.0.1; earlier releases up to v1.0.0 were published under the MIT license).</p>",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "keywords": [
+    "Quechua",
+    "tokenization",
+    "morphology",
+    "low-resource NLP",
+    "agglutinative languages",
+    "MorphAcc"
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2606.23943",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.57967/hf/12215",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.57967/hf/12216",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.57967/hf/12211",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/Disentangle-Lab/QuechuaTok",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
